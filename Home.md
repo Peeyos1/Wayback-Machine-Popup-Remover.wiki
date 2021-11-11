@@ -1,0 +1,1 @@
+Welcome to the Wayback Machine Popup Remover Wiki!
